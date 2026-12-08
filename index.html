@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>NEON SHOOTER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="arena">
+    <div id="menu" class="panel">
+        <div class="box">
+            <h1>NEON SHOOTER</h1>
+            <p>
+                A / D = Gerak<br>
+                Enter = Serang
+            </p>
+            <button id="playBtn">Mulai Game</button>
+        </div>
+    </div>
+
+    <div id="ui">
+        <div>SCORE: <span id="scoreVal">0</span></div>
+        <div>LEVEL: <span id="levelVal">1</span></div>
+        <div>TIME: <span id="timeVal">0</span>s</div>
+    </div>
+    <canvas id="stage" width="800" height="500"></canvas>
+    <div id="finish" class="panel hidden">
+        <div class="box">
+            <h1>GAME OVER</h1>
+            <p>Score Akhir: <span id="finalScore">0</span></p>
+            <p>Waktu Bertahan: <span id="surviveTime">0</span> detik</p>
+            <p>High Score: <span id="highScore">0</span></p>
+            <button id="retryBtn">Main Lagi</button>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
